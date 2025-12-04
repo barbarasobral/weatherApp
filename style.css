@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100vw;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: whitesmoke;
+    background-color: #08113a;
+    padding: 20px;
+    border-radius: 50px;
+    width: 400px;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    font-size: xx-large;
+    padding: 15px;
+}
+
+.box-container {
+    background-color: #08113a;
+    box-shadow: #08113a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+}
+
+.dashboard-container {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: background-image 1s ease-in-out;
+    color: white;
+}
+
+.hot-bg {
+    background-image: url('/weatherApp/img/bd-sun.jpg');
+}
+
+.cold-bg {
+    background-image: url('/weatherApp/img/bg-cold.jpg');
+}
+
+input {
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+}
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+.weather-card {
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    margin: auto;
+}
+
+#temperature {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+#search-button {
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: #4caf50;
+    color: white;
+    margin-left: 5px;
+}
+
+#search-button:hover {
+    background-color: #0a3a0b;
+}
